@@ -9,19 +9,21 @@ An analysis of 5,110 patient records to find which characteristics are linked to
 
 ## Key Findings
 
-**1. Age is the strongest factor.** The stroke rate rises from 0.4% for patients under 45 to 5.2% for ages 45–64 and 15.5% for ages 65+.
+**1. Age is the strongest factor.** The stroke rate rises from 0.4% for patients under 45 to 5.2% for ages 45-64 and 15.5% for ages 65+.
 
-[Stroke rate by age group](figure1_age.png)
+<img src="image/figure1_age.png" alt="Stroke rate by age group" width="600">
 
 **2. Hypertension is linked to stroke, but age explains part of the difference.** Overall, patients with hypertension had a stroke rate 3.3 times higher (13.3% vs. 4.0%). Within the same age group, the gap shrinks to about 1.5 times (for example, 21.7% vs. 13.7% among patients 65+).
 
-[Stroke rate by hypertension within each age group](figure2_hypertension.png)
+<img src="image/figure2_hypertension.png" alt="Stroke rate by hypertension within each age group" width="600">
 
-**3. Stroke patients had higher glucose levels.** Glucose levels were right-skewed, so medians were compared: 105.2 mg/dL for stroke patients vs. 91.5 mg/dL for others.
+**3. Heart disease is also linked to stroke.** Patients with heart disease had a stroke rate of 17.0%, compared with 4.2% for those without. This comparison was not adjusted for age.
 
-[Median glucose level](figure3_glucose.png)
+**4. Stroke patients had higher glucose levels.** Glucose levels were right-skewed, so medians were compared: 105.2 mg/dL for stroke patients vs. 91.5 mg/dL for others.
 
-**4. The smoking pattern reflects age.** Former smokers had the highest stroke rate (8.1%), but they were also the oldest group (mean age 55.9 vs. 46.9–48.4 for the others).
+<img src="image/figure3_glucose.png" alt="Median glucose level" width="600">
+
+**5. The smoking pattern reflects age.** Former smokers had the highest stroke rate (8.1%), but they were also the oldest group (mean age 55.9 vs. 46.9-48.4 for the others). The data cannot show a direct effect of smoking.
 
 ------
 
